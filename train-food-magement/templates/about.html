@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1 style="text-align:center; margin-bottom: 30px; color: #2c3e50;">About This Project</h1>
+
+<div
+  style="max-width: 700px; margin: 0 auto; font-size: 18px; line-height: 1.6; color: #444; background: #fefefe; padding: 25px 30px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+
+  <p>This <strong>Train Food Management System</strong> is designed to enhance the onboard meal experience for
+    passengers by offering a simple, efficient, and modern way to order food onboard.</p>
+
+  <ul style="list-style: none; padding-left: 0; margin: 20px 0; color: #333;">
+    <li style="margin-bottom: 12px; font-size: 20px;">🕒 <strong>Live order time</strong> displayed for accuracy and
+      convenience</li>
+    <li style="margin-bottom: 12px; font-size: 20px;">🍱 <strong>One-click ordering</strong> with digital receipts sent
+      instantly</li>
+    <li style="margin-bottom: 12px; font-size: 20px;">🧾 <strong>Track your orders</strong> anytime to stay updated</li>
+  </ul>
+
+  <h3 style="color: #2c3e50; margin-top: 40px;">How It Works</h3>
+  <ol style="margin-left: 20px; font-size: 16px; color: #555;">
+    <li>Choose your preferred meals from the menu.</li>
+    <li>Provide your train details and seat information.</li>
+    <li>Place your order with a click and receive a digital receipt.</li>
+    <li>Track your order status live and get it delivered onboard.</li>
+  </ol>
+
+  <h3 style="color: #2c3e50; margin-top: 40px;">Technology Used</h3>
+  <p style="font-size: 16px; color: #555;">Built with <strong>Python, Flask, SQLite, and HTML/CSS</strong> to provide a
+    lightweight and efficient user experience.</p>
+
+  <h3 style="color: #2c3e50; margin-top: 40px;">Get In Touch</h3>
+  <p>If you have feedback or questions, please <a href="mailto:support@trainfood.com"
+      style="color:#007bff; text-decoration:none;">email us</a> — we'd love to hear from you!</p>
+
+  <p style="font-style: italic; margin-top: 30px;">Developed with ❤️ to make your travel experience more delicious and
+    hassle-free.</p>
+
+  <div style="text-align:center; margin-top: 40px;">
+    <a href="/assign_order"
+      style="background:#007bff; color:#fff; padding: 12px 30px; border-radius: 6px; text-decoration:none; font-weight:700;">Order
+      Your Meal Now 🍽️</a>
+  </div>
+</div>
+{% endblock %}

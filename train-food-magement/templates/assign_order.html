@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Assign Food Order</h2>
+<form method="POST">
+    <label>Train Number:</label><br><input name="train_number"><br>
+    <label>Passenger Name:</label><br><input name="passenger_name"><br>
+    <label>Food Item ID:</label><br><input name="food_id"><br>
+    <label>Quantity:</label><br><input name="quantity"><br><br>
+    <button type="submit">Assign Order</button>
+</form>
+{% endblock %}

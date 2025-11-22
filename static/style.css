@@ -1,0 +1,272 @@
+/* Global Reset */
+body {
+    font-family: 'Nunito', 'Segoe UI', sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #007bff;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin: 5px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Live Time */
+#live-time {
+    text-align: center;
+    font-size: 1rem;
+    color: #555;
+    margin-top: 10px;
+}
+
+/* Page Container */
+.container {
+    max-width: 1000px;
+    margin: 2em auto;
+    background: white;
+    padding: 2em;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    overflow-x: auto;
+}
+
+/* Homepage Banner */
+.home-bg {
+    background-image: url("https://c4.wallpaperflare.com/wallpaper/495/760/53/cuisine-food-india-indian-wallpaper-preview.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 100px 20px;
+    border-radius: 12px;
+    color: white;
+    text-align: center;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+    position: relative;
+    z-index: 1;
+}
+
+.home-bg::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: -1;
+    border-radius: 12px;
+}
+
+/* Forms */
+form input, form select {
+    padding: 10px;
+    width: 100%;
+    margin-bottom: 1em;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+form button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+form button:hover {
+    background-color: #0056b3;
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1.5em;
+    table-layout: auto;
+    word-wrap: break-word;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+    white-space: nowrap;
+}
+
+th {
+    background-color: #007bff;
+    color: white;
+}
+
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Receipt Box */
+.receipt {
+    background: #e6f0ff;
+    border: 2px dashed #007bff;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    max-width: 600px;
+    margin: 30px auto;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.receipt p {
+    margin: 10px 0;
+    font-size: 1.1rem;
+}
+
+.receipt .total {
+    font-size: 1.3rem;
+    color: #004085;
+    font-weight: bold;
+}
+
+/* Food Grid Display */
+.menu-heading {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    color: #007bff;
+}
+
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.food-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.food-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.food-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.food-card h3 {
+    margin: 10px 0 5px;
+    font-size: 1.2rem;
+    color: #007bff;
+}
+
+.food-card .desc {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.food-card .price {
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #004085;
+}
+
+/* Buttons */
+button, .btn {
+    padding: 0.5em 1em;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #0056b3;
+}
+
+a.btn-danger {
+    background-color: #dc3545;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+a.btn-danger:hover {
+    background-color: #c82333;
+    text-decoration: underline;
+}
+
+/* Headings */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #007bff;
+}
+
+/* About Section */
+.about-section {
+    background-color: #f8f9fa;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.about-list {
+    list-style-type: none;
+    padding-left: 0;
+    margin: 20px 0;
+}
+
+.about-list li {
+    padding: 8px 0;
+    font-size: 1.05rem;
+    border-bottom: 1px dashed #ccc;
+}
+
+/* Responsive */
+@media screen and (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .container {
+        margin: 1em;
+        padding: 1em;
+    }
+}

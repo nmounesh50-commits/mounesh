@@ -1,0 +1,60 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>🍽️ Assign Food Order</h2>
+<form method="POST">
+    <label>Train Number</label>
+    <input type="text" name="train_number" required>
+
+    <label>Passenger Name</label>
+    <input type="text" name="passenger_name" required>
+
+    <label>Seat Number</label>
+    <input type="text" name="seat_number" required>
+
+    <label>Phone Number</label>
+    <input type="text" name="phone_number" required>
+
+    <label>From Station</label>
+    <input type="text" name="from_station" required>
+
+    <label>To Station</label>
+    <input type="text" name="to_station" required>
+
+    <label>Delivery Station (Where to Deliver)</label>
+    <input type="text" name="delivery_station" required>
+
+    <label>Train Location (GPS Coordinates)</label>
+    <div style="margin-bottom: 10px;">
+        <input type="text" name="latitude" id="latitude" placeholder="Latitude e.g. 28.6139" required>
+        <input type="text" name="longitude" id="longitude" placeholder="Longitude e.g. 77.2090" required>
+        <button type="button" onclick="getLocation()">📍 Use My Location</button>
+    </div>
+
+    <label>Food Item</label>
+    <select name="food_id" required>
+        {% for item in food %}
+        <option value="{{ item[0] }}">{{ item[1] }} - ₹{{ item[2] }}</option>
+        {% endfor %}
+    </select>
+
+    <label>Quantity</label>
+    <input type="number" name="quantity" value="1" min="1" required>
+
+    <button type="submit">Order Now</button>
+</form>
+
+<script>
+    function getLocation() {
+        if (navigator.geolocation) {
+            navigator.geolocation.getCurrentPosition(function (position) {
+                document.getElementById("latitude").value = position.coords.latitude.toFixed(6);
+                document.getElementById("longitude").value = position.coords.longitude.toFixed(6);
+            }, function (error) {
+                alert("Unable to retrieve your location.");
+            });
+        } else {
+            alert("Geolocation is not supported by this browser.");
+        }
+    }
+</script>
+{% endblock %}

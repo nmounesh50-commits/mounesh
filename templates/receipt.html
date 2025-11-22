@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="receipt">
+    <h2>✅ Order Successfully Placed!</h2>
+
+    <p><strong>Train Number:</strong> {{ train }}</p>
+    <p><strong>Passenger Name:</strong> {{ passenger }}</p>
+    <p><strong>Seat Number:</strong> {{ seat_number }}</p>
+    <p><strong>Email ID:</strong> {{ email }}</p>
+    <p><strong>Phone:</strong> {{ phone }}</p>
+
+    <p><strong>From Station:</strong> {{ from_station }}</p>
+    <p><strong>To Station:</strong> {{ to_station }}</p>
+    <p><strong>Delivery Station:</strong> {{ delivery_station }}</p>
+    <p><strong>Train GPS Location:</strong> Latitude: {{ latitude }}, Longitude: {{ longitude }}</p>
+
+    <p><strong>Food Item:</strong> {{ food_name }}</p>
+    <p><strong>Quantity:</strong> {{ quantity }}</p>
+    <p><strong>Total Price:</strong> ₹{{ total }}</p>
+    <p><strong>Order Time:</strong> {{ order_time }}</p>
+</div>
+{% endblock %}
